@@ -18,7 +18,7 @@ I work on adsorption and molecular transport in porous materials, using classica
 <details>
 <summary>Recently updated</summary>
 
-- [Sep-Pilot](https://github.com/Yong-Q/Sep-Pilot) · 2026-12-28 — An AI research copilot for planning and tracking molecular simulation workflows.
+- [Sep-Pilot](https://github.com/Yong-Q/Sep-Pilot) · 2026-12-29 — An AI research copilot for planning and tracking molecular simulation workflows.
 - [meeting](https://github.com/Yong-Q/meeting) · 2026-12-12 — JavaScript
 - [test_1124](https://github.com/Yong-Q/test_1124) · 2026-12-03 — Python
 
